@@ -21,7 +21,7 @@
     "similarity": "^1.2.1",
     "didyoumean": "^1.2.2",
     "figlet": "^1.8.0",
-    "file-type": "^16.5.4",
+    "file-type": "^22.0.1",
     "yargs": "^17.7.2",
     "formdata-node": "^4.3.2",
     "cheerio": "^1.0.0-rc.12",
