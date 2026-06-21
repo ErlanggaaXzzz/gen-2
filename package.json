@@ -23,7 +23,7 @@
     "figlet": "^1.8.0",
     "file-type": "^16.5.4",
     "yargs": "^17.7.2",
-    "formdata-node": "^4.3.2",
+    "formdata-node": "^6.0.3",
     "cheerio": "^1.0.0-rc.12",
     "human-readable": "^0.2.1",
     "jimp": "^0.16.1",
